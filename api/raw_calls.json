@@ -1,0 +1,219 @@
+{
+    "calls": {
+        "AAD": {
+            "body": "{\n  \"invoice_number\": \"<invoice_number>\",\n  \"invoice_date\": \"<invoice_date>\",\n  \"due_date\": \"<due_date>\",\n  \"currency\": \"<currency>\",\n  \"template_id\": \"<template_id>\",\n  \"footer_text\": \"<footer_text>\",\n  \"branding\": {\n    \"logo_url\": \"<branding_logo>\",\n    \"primary_color\": \"<branding_color>\"\n  },\n  \"emitter_name\": \"<emitter_name>\",\n  \"emitter_address\": \"<emitter_address>\",\n  \"emitter_email\": \"<emitter_email>\",\n  \"emitter_phone\": \"<emitter_phone>\",\n  \"emitter_siret\": \"<emitter_siret>\",\n  \"client_name\": \"<client_name>\",\n  \"client_address\": \"<client_address>\",\n  \"client_email\": \"<client_email>\",\n  \"line_items\": [\n    <line_items>\n  ],\n  \"tax_rate\": <tax_rate>,\n  \"discount_type\": \"<discount_type>\",\n  \"discount_value\": <discount_value>,\n  \"notes\": \"<notes>\",\n  \"payment_status\": \"<payment_status>\",\n  \"paid_at\": \"<paid_at>\",\n  \"payment_method\": {\n    \"type\": \"<payment_method_type>\",\n    \"label\": \"<payment_method_label>\",\n    \"transaction_id\": \"<transaction_id>\",\n    \"receipt_number\": \"<receipt_number>\"\n  },\n  \"lang\": \"<language>\"\n}",
+            "body_params": {
+                "AAI": {
+                    "doc": "Numéro de facture unique",
+                    "key": "invoice_number",
+                    "private": true
+                },
+                "AAJ": {
+                    "doc": "Date de la facture (YYYY-MM-DD)",
+                    "key": "invoice_date",
+                    "private": true
+                },
+                "AAK": {
+                    "doc": "Date d'échéance (YYYY-MM-DD)",
+                    "key": "due_date",
+                    "private": true,
+                    "value": ""
+                },
+                "AAL": {
+                    "doc": "Devise : EUR, USD, GBP, XOF, XAF, GNF, MAD, TND, DZD, XPF. Défaut: EUR",
+                    "key": "currency",
+                    "private": true,
+                    "value": "XOF"
+                },
+                "AAM": {
+                    "doc": "Modèle de facture : classic, modern, minimal. Défaut: classic",
+                    "key": "template_id",
+                    "private": true
+                },
+                "AAN": {
+                    "doc": "Texte du pied de page (toutes les pages). Défaut: 'Document généré par DocForge'",
+                    "key": "footer_text",
+                    "private": true,
+                    "value": ""
+                },
+                "AAO": {
+                    "doc": "URL du logo (PNG/JPG, max 200x60px recommandé)",
+                    "key": "branding_logo",
+                    "private": true,
+                    "value": ""
+                },
+                "AAP": {
+                    "doc": "Couleur principale en hex (#RRGGBB). Ex: #14B8A6",
+                    "key": "branding_color",
+                    "private": true
+                },
+                "AAQ": {
+                    "doc": "Nom ou raison sociale de l'émetteur",
+                    "key": "emitter_name",
+                    "private": true
+                },
+                "AAR": {
+                    "doc": "Adresse de l'émetteur (multiligne avec \\n)",
+                    "key": "emitter_address",
+                    "private": true,
+                    "value": ""
+                },
+                "AAS": {
+                    "doc": "Email de l'émetteur",
+                    "key": "emitter_email",
+                    "private": true,
+                    "value": ""
+                },
+                "AAT": {
+                    "doc": "Téléphone de l'émetteur",
+                    "key": "emitter_phone",
+                    "private": true,
+                    "value": ""
+                },
+                "AAU": {
+                    "doc": "Numéro SIRET de l'émetteur",
+                    "key": "emitter_siret",
+                    "private": true,
+                    "value": ""
+                },
+                "AAV": {
+                    "doc": "Nom ou raison sociale du client",
+                    "key": "client_name",
+                    "private": true,
+                    "value": "Client SARL"
+                },
+                "AAW": {
+                    "doc": "Adresse du client (multiligne avec \\n)",
+                    "key": "client_address",
+                    "private": true,
+                    "value": ""
+                },
+                "AAX": {
+                    "doc": "Email du client",
+                    "key": "client_email",
+                    "private": true,
+                    "value": ""
+                },
+                "AAY": {
+                    "key": "line_items",
+                    "private": true,
+                    "value": "{       \"description\": \"Service de conseil\",       \"quantity\": 10,       \"unit_price\": 150000     },     {       \"description\": \"Développement sur mesure\",       \"quantity\": 1,       \"unit_price\": 2500000     }"
+                },
+                "AAZ": {
+                    "doc": "Taux de TVA en %. Défaut: 0",
+                    "key": "tax_rate",
+                    "private": true,
+                    "value": "0"
+                },
+                "AAa": {
+                    "doc": "Type de remise : none, percentage, fixed. Défaut: none",
+                    "key": "discount_type",
+                    "private": true,
+                    "value": "none"
+                },
+                "AAb": {
+                    "doc": "Valeur de la remise (% ou montant fixe selon type)",
+                    "key": "discount_value",
+                    "private": true
+                },
+                "AAc": {
+                    "doc": "Notes ou conditions de paiement",
+                    "key": "notes",
+                    "private": true,
+                    "value": ""
+                },
+                "AAf": {
+                    "doc": "Statut de paiement : paid, unpaid, pending, refunded. Défaut: unpaid",
+                    "key": "payment_status",
+                    "private": true
+                },
+                "AAg": {
+                    "doc": "Date de paiement (YYYY-MM-DD). Utilisé si payment_status = paid",
+                    "key": "paid_at",
+                    "private": true
+                },
+                "AAh": {
+                    "doc": "Type : card, mobile_money, bank_transfer, cash, crypto, other",
+                    "key": "payment_method_type",
+                    "private": true
+                },
+                "AAi": {
+                    "doc": "Libellé affiché (ex: 'Visa •••• 4242', 'Orange Money')",
+                    "key": "payment_method_label",
+                    "private": true
+                },
+                "AAj": {
+                    "doc": "ID de transaction (référence interne/externe)",
+                    "key": "transaction_id",
+                    "private": true
+                },
+                "AAk": {
+                    "doc": "Numéro de reçu",
+                    "key": "receipt_number",
+                    "private": true
+                },
+                "AAn": {
+                    "doc": "PDF labels language: fr, en, es. Default: fr",
+                    "key": "language",
+                    "private": true,
+                    "value": ""
+                }
+            },
+            "doc_link": "https://docforge.nocode-afrique.com/docs",
+            "initialized": true,
+            "method": "post",
+            "must_reinitialize": false,
+            "name": "Generate an Invoice PDF",
+            "publish_as": "action",
+            "rank": 0,
+            "ret_value": "api.1769613756305x883061877597012000.plugin_api.AAD",
+            "should_reinitialize": true,
+            "types": "{\"plugin_api.AAD\":{\"caption\":\"Generate an Invoice PDF\",\"fields\":{\"_p_body.success\":{\"ret_btype\":\"boolean\",\"caption\":\"body success\",\"sample_value\":true,\"path\":[\"body\",\"success\"]},\"_p_body.data.invoice_id\":{\"ret_btype\":\"text\",\"caption\":\"body invoice_id\",\"sample_value\":\"string value\",\"path\":[\"body\",\"data\",\"invoice_id\"]},\"_p_body.data.pdf_url\":{\"ret_btype\":\"file\",\"caption\":\"body pdf_url\",\"sample_value\":\"string value\",\"path\":[\"body\",\"data\",\"pdf_url\"]},\"_p_body.data.generated_at\":{\"ret_btype\":\"text\",\"caption\":\"body generated_at\",\"sample_value\":\"string value\",\"path\":[\"body\",\"data\",\"generated_at\"]},\"_p_body.data.credits_remaining\":{\"ret_btype\":\"number\",\"caption\":\"body credits_remaining\",\"sample_value\":86,\"path\":[\"body\",\"data\",\"credits_remaining\"]},\"_p_body.debug_id\":{\"ret_btype\":\"text\",\"caption\":\"body debug_id\",\"sample_value\":\"string value\",\"path\":[\"body\",\"debug_id\"]},\"_p_error.status_code\":{\"ret_btype\":\"number\",\"caption\":\"error status_code\",\"sample_value\":200,\"path\":[\"error\",\"status_code\"]},\"_p_error.status_message\":{\"ret_btype\":\"text\",\"caption\":\"error status_message\",\"sample_value\":\"string value\",\"path\":[\"error\",\"status_message\"]},\"_p_error.body\":{\"ret_btype\":\"text\",\"caption\":\"error body\",\"sample_value\":\"string value\",\"path\":[\"error\",\"body\"]},\"_p_returned_an_error\":{\"ret_btype\":\"boolean\",\"caption\":\"returned_an_error\",\"sample_value\":false,\"path\":[\"returned_an_error\"]}}}}",
+            "url": "[url]",
+            "url_params": {
+                "AAl": {
+                    "key": "url",
+                    "private": true,
+                    "value": "https://lgbeayomtavlfoumknex.supabase.co/functions/v1/generate-invoice",
+                    "visibility": "hidden"
+                }
+            },
+            "wrap_error": true
+        },
+        "AAd": {
+            "doc_link": "https://docforge.nocode-afrique.com/docs",
+            "initialized": true,
+            "method": "get",
+            "must_reinitialize": false,
+            "name": "Get an Invoice PDF",
+            "publish_as": "data",
+            "rank": 1,
+            "ret_value": "api.1769613756305x883061877597012000.plugin_api.AAd",
+            "should_reinitialize": true,
+            "types": "{\"plugin_api.AAd\":{\"caption\":\"Get an Invoice PDF\",\"fields\":{\"_p_body.success\":{\"ret_btype\":\"boolean\",\"caption\":\"body success\",\"sample_value\":true,\"path\":[\"body\",\"success\"]},\"_p_body.data.invoice_id\":{\"ret_btype\":\"text\",\"caption\":\"body invoice_id\",\"sample_value\":\"string value\",\"path\":[\"body\",\"data\",\"invoice_id\"]},\"_p_body.data.pdf_url\":{\"ret_btype\":\"file\",\"caption\":\"body pdf_url\",\"sample_value\":\"string value\",\"path\":[\"body\",\"data\",\"pdf_url\"]},\"_p_body.data.expires_at\":{\"ret_btype\":\"text\",\"caption\":\"body expires_at\",\"sample_value\":\"string value\",\"path\":[\"body\",\"data\",\"expires_at\"]},\"_p_body.data.generated_at\":{\"ret_btype\":\"text\",\"caption\":\"body generated_at\",\"sample_value\":\"string value\",\"path\":[\"body\",\"data\",\"generated_at\"]},\"_p_error.status_code\":{\"ret_btype\":\"number\",\"caption\":\"error status_code\",\"sample_value\":200,\"path\":[\"error\",\"status_code\"]},\"_p_error.status_message\":{\"ret_btype\":\"text\",\"caption\":\"error status_message\",\"sample_value\":\"string value\",\"path\":[\"error\",\"status_message\"]},\"_p_error.body\":{\"ret_btype\":\"text\",\"caption\":\"error body\",\"sample_value\":\"string value\",\"path\":[\"error\",\"body\"]},\"_p_returned_an_error\":{\"ret_btype\":\"boolean\",\"caption\":\"returned_an_error\",\"sample_value\":false,\"path\":[\"returned_an_error\"]}}}}",
+            "url": "[url][invoice_id]",
+            "url_params": {
+                "AAe": {
+                    "doc": "L'UUID de la facture",
+                    "key": "invoice_id",
+                    "private": true
+                },
+                "AAm": {
+                    "key": "url",
+                    "private": true,
+                    "value": "https://lgbeayomtavlfoumknex.supabase.co/functions/v1/get-invoice-url?invoice_id=",
+                    "visibility": "hidden"
+                }
+            },
+            "wrap_error": true
+        }
+    },
+    "human": "DocForge API",
+    "shared_headers": {
+        "AAC": {
+            "key": "x-api-key",
+            "private": true,
+            "visibility": "secret"
+        }
+    }
+}

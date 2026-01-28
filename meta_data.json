@@ -1,0 +1,18 @@
+{
+    "categories": {
+        "0": "PDF",
+        "1": "productivity",
+        "2": "small business",
+        "3": "compliance",
+        "4": "data (things)"
+    },
+    "data_tracked": true,
+    "data_tracked_description": "DocForge processes only the data provided by the Bubble app to generate PDF invoices and receipts (company, client, invoice items, totals, and payment details).\n\nThis data is used solely for PDF generation and is not used for analytics, marketing, or third-party tracking.\n\nUsage limits (monthly credits and daily tests) are enforced using account-level counters and local storage on the user’s device.",
+    "demo_page": "https://docforge.nocode-afrique.com",
+    "description": "DocForge is a PDF invoice and document generator designed for Bubble applications.\n\nIt allows Bubble developers to generate professional, structured, and fully customizable PDF invoices and receipts directly from workflows, without relying on external PDF tools or manual exports.\n\nDocForge supports:\n- Multiple invoice layouts (Classic, Modern, Minimal)\n- UTF-8 text encoding (accented characters and international languages)\n- Multi-currency invoices (including FCFA / XOF)\n- Multi-languages supported (FR, EN & ES)\n- Line items with quantities, unit prices, discounts, and totals\n- Optional taxes (VAT or custom tax rates)\n- Payment details (method, transaction ID, receipt reference)\n- Company and client information blocks\n- Automatic totals calculation (subtotal, total, balance due)\n\nThe plugin is designed to work entirely within Bubble’s workflow system and can be used in SaaS products, admin dashboards, client portals, or internal tools.\n",
+    "image": "//meta-q.cdn.bubble.io/f1769624708695x496957101948461760/ChatGPT%20Image%2028%20janv.%202026%2C%2015_51_19%20-%20Modifi%C3%A9.png",
+    "license": "open_source",
+    "link": "https://docforge.nocode-afrique.com",
+    "name": "DocForge – PDF Invoice Generator",
+    "plugin_instructions": "DocForge allows you to generate PDF invoices and receipts from your Bubble workflows.\n\nHow it works\n\n1. Install the DocForge plugin in your Bubble app\n2. Use the provided actions to send structured invoice data:\n   - Company information\n   - Client information\n   - Invoice metadata (number, date, due date, currency)\n   - Line items (description, quantity, unit price)\n   - Taxes, discounts, totals\n   - Payment details (optional)\n3. Select an invoice template (Classic, Modern, or Minimal)\n4. Generate a PDF file that can be:\n   - Downloaded\n   - Stored in Bubble\n   - Sent to clients by email\n   - Displayed in your application\n\nFree plan (automatic)\n\nDocForge includes a **free plan**:\n- 15 PDF generations per month\n- Automatically activated for all new users\n- Credits reset every month\n- No payment required\n\nWhen free credits are exhausted, PDF generation is temporarily disabled and users are invited to contact the DocForge team for extended access.\n\nAt this stage, credits are managed manually to evaluate real usage and pricing needs.\n\nUsage limits\n\n- Each user is limited to **5 PDF generations per day**\n- Daily limits are enforced using local storage on the user’s device\n- Monthly limits are enforced at the account level\n\nSupported use cases\n\n- Invoices\n- Receipts\n- Proof of payment\n- Client billing documents\n- Internal accounting exports\n\nNotes\n\n- The plugin is UTF-8 compliant and supports accented characters\n- No external PDF service is required\n- No subscription is required to start testing\n"
+}
